@@ -1,3 +1,6 @@
+Tier: Running
+What runs: live site at laurenchaplinski.com, deploys from main.
+
 # Status
 
 ## Waiting on Lauren

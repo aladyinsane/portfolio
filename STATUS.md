@@ -4,7 +4,7 @@ What runs: live site at laurenchaplinski.com, deploys from main.
 # Status
 
 ## Waiting on Lauren
-- Review and merge [PR 35](https://github.com/aladyinsane/portfolio/pull/35): pin `Azure/static-web-apps-deploy` to a commit SHA. Check the PR preview deploy goes green first.
+(none)
 
 ## In progress
 (none)
@@ -13,4 +13,4 @@ What runs: live site at laurenchaplinski.com, deploys from main.
 - Look at the `skip_deploy_on_missing_secrets` input in the PR preview job: the pinned action version doesn't declare it, so it has never done anything.
 
 ## Done
-(none recorded yet; see git history)
+- PR 35 merged 2026-11-20: `Azure/static-web-apps-deploy` pinned to a commit SHA.

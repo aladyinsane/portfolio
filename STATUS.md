@@ -15,4 +15,3 @@ What runs: live site at laurenchaplinski.com, deploys from main.
 - Try `env: SKIP_DEPLOY_ON_MISSING_SECRETS: true` (Microsoft's documented form) in place of the `with:` input in `pr_preview`, to drop the "Unexpected input" warning on every PR preview run. Untested; the current form works.
 
 ## Done
-- PR 35 merged 2026-11-20: `Azure/static-web-apps-deploy` pinned to a commit SHA.

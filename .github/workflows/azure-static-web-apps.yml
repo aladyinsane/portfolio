@@ -3,6 +3,10 @@ name: Azure Static Web Apps CI/CD
 on:
   push:
     branches: [main]
+    # Work notes, not part of the site. A push that changes only these does not deploy.
+    paths-ignore:
+      - STATUS.md
+      - HISTORY.md
   pull_request:
     types: [opened, synchronize, reopened, closed]
     branches: [main]

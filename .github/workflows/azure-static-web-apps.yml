@@ -3,6 +3,10 @@ name: Azure Static Web Apps CI/CD
 on:
   push:
     branches: [main]
+    # Work notes, not pages. A push that changes only these does not deploy.
+    paths-ignore:
+      - STATUS.md
+      - HISTORY.md
   pull_request:
     types: [opened, synchronize, reopened, closed]
     branches: [main]
@@ -14,7 +18,9 @@ on:
 # on runs #78 and #84.
 
 jobs:
-  # Production. Every push to main deploys the live site. A newer merge cancels an
+  # Production. A push to main deploys the live site, unless it changes only the files
+  # in paths-ignore above. A failed deploy is not retried by a later STATUS push:
+  # re-run it with `gh run rerun <id>`. A newer merge cancels an
   # in-flight deploy of an older one. Safe: Azure Static Web Apps uploads the whole
   # build and then swaps atomically, so a cancelled deploy leaves the previous version
   # serving rather than a half-uploaded site.

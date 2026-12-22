@@ -4,7 +4,7 @@ What runs: live site at laurenchaplinski.com, deploys from main.
 # Status
 
 ## Waiting on Lauren
-- Merge [PR 36](https://github.com/aladyinsane/portfolio/pull/36): updates `parse5` to 8.1.1 and clears the 3 high npm findings. Lockfile only, built site identical, fresh qa-peer passed 2026-12-21.
+(none)
 
 ## In progress
 (none)
@@ -16,3 +16,4 @@ What runs: live site at laurenchaplinski.com, deploys from main.
 - Try `env: SKIP_DEPLOY_ON_MISSING_SECRETS: true` (Microsoft's documented form) in place of the `with:` input in `pr_preview`, to drop the "Unexpected input" warning on every PR preview run. Untested; the current form works.
 
 ## Done
+- 2026-12-21: `parse5` updated to 8.1.1, clearing the 3 high npm findings ([PR 36](https://github.com/aladyinsane/portfolio/pull/36), merged and deployed). A fresh qa-peer passed it. Branch and worktree deleted.

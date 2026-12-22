@@ -39,7 +39,8 @@ comment inside the MDX file — these don't render on the page.
 Deploys via GitHub Actions to Azure Static Web Apps
 (`.github/workflows/azure-static-web-apps.yml`), on the Free plan. Already connected —
 push to `main` (or open a PR) to trigger a deploy. PRs get their own preview
-environment; closing the PR tears it down automatically.
+environment; closing the PR tears it down automatically. A push that changes only
+`STATUS.md` or `HISTORY.md` doesn't deploy.
 
 To reconnect this to a different Azure resource in the future:
 
@@ -49,7 +50,7 @@ To reconnect this to a different Azure resource in the future:
 2. Grab its deployment token (resource Overview → **Manage deployment token**) and add
    it as a repo secret named `AZURE_STATIC_WEB_APPS_API_TOKEN`
    (Settings → Secrets and variables → Actions), replacing the old one.
-3. Re-run the workflow (or push to `main`) to deploy.
+3. Re-run the workflow (or push a site change to `main`) to deploy.
 
 A separate `ci.yml` workflow runs typecheck + build on every PR regardless of whether
 the Azure secret is set, so you get build feedback even before hosting is wired up.

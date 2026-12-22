@@ -4,7 +4,7 @@ What runs: live site at laurenchaplinski.com, deploys from main.
 # Status
 
 ## Waiting on Lauren
-(none)
+- Merge [PR 36](https://github.com/aladyinsane/portfolio/pull/36): updates `parse5` to 8.1.1 and clears the 3 high npm findings. Lockfile only, built site identical, fresh qa-peer passed 2026-12-21.
 
 ## In progress
 (none)

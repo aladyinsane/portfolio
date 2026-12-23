@@ -4,7 +4,7 @@ What runs: live site at laurenchaplinski.com, deploys from main.
 # Status
 
 ## Waiting on Lauren
-- Merge [PR 38](https://github.com/aladyinsane/portfolio/pull/38): `semver` update and the README `ci.yml` fix. A fresh qa-peer passed it. Merging deploys the site. Then Claude removes the worktree.
+(none)
 
 ## In progress
 (none)
@@ -16,5 +16,6 @@ What runs: live site at laurenchaplinski.com, deploys from main.
 - Try `env: SKIP_DEPLOY_ON_MISSING_SECRETS: true` (Microsoft's documented form) in place of the `with:` input in `pr_preview`, to drop the "Unexpected input" warning on every PR preview run. Untested; the current form works.
 
 ## Done
+- 2026-12-22: Updated `semver` and fixed the README section about the removed `ci.yml` ([PR 38](https://github.com/aladyinsane/portfolio/pull/38), merged and deployed; live pages load). A fresh qa-peer passed it.
 - 2026-12-22: A push that changes only STATUS or HISTORY no longer redeploys the site ([PR 37](https://github.com/aladyinsane/portfolio/pull/37), merged and deployed). A fresh qa-peer passed it. If a deploy fails, rerun only the latest run: an older one puts an older site back.
 - 2026-12-21: `parse5` updated to 8.1.1, clearing the 3 high npm findings ([PR 36](https://github.com/aladyinsane/portfolio/pull/36), merged and deployed). A fresh qa-peer passed it. Branch and worktree deleted.

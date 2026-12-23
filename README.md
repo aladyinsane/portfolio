@@ -52,8 +52,9 @@ To reconnect this to a different Azure resource in the future:
    (Settings → Secrets and variables → Actions), replacing the old one.
 3. Re-run the workflow (or push a site change to `main`) to deploy.
 
-A separate `ci.yml` workflow runs typecheck + build on every PR regardless of whether
-the Azure secret is set, so you get build feedback even before hosting is wired up.
+There is no separate CI workflow. The same workflow runs typecheck + build before each
+deploy, so a PR that doesn't build fails its preview check. If the Azure secret is
+missing, a PR still builds and only the preview deploy is skipped.
 
 ## Outstanding content
 
